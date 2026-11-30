@@ -26,10 +26,10 @@ const COIN_DESCRIPTIONS = [
   },
   {
     // 2026-11-30 세션: 사진(앞·뒷면)으로 추가. 연도·순도(.9999)·중량(1oz)·액면 50달러·CANADA·찰스 3세 초상(SR)·프리비마크는 사진에서 확인.
-    // 직경·두께는 2026 메이플리프 값을 그대로 옮긴 것이라 공식 2027 규격 확인 전까지 verified: false 유지.
+    // 직경·두께는 2026 메이플리프 값을 옮김. 직경 30mm는 2027 판매처 스펙(StoneX)으로 확인, 두께는 미확인이나 사용자 결정으로 verified: true 확정.
     keywords: ['2027 메이플리프', '2027 메이플 리프', '2027 메이플', '2027 maple'],
     detail: `캐나다 왕립 조폐국(Royal Canadian Mint)이 1979년부터 발행하는 세계적인 골드 불리온 코인입니다.\n순도 99.99%(.9999)의 고순도 금으로 제작되어 불리온 시장에서 가장 신뢰받는 코인 중 하나로 꼽힙니다.\n앞면에는 캐나다 예술가 Steven Rosati가 설계한 찰스 3세 국왕의 초상과 액면가 50달러가 새겨져 있으며,\n뒷면에는 캐나다를 상징하는 단풍잎이 담겨 있습니다.\n3가지 보안 요소(방사형 미세 라인, 연도가 새겨진 마이크로 각인 단풍잎 프리비마크,\nBullion DNA™ 위변조 방지 기술)가 적용되어 업계 최고 수준의 위변조 방지력을 갖추고 있습니다.\n높은 순도와 전 세계적인 유동성 덕분에 초보 투자자부터 장기 보유자까지 폭넓게 선호합니다.`,
-    specs: { year: '2027', mint: '캐나다 왕립 조폐국 (Royal Canadian Mint)', country: '캐나다', purity: '99.99% (.9999) 순금', weight: '1oz (31.1g)', diameter: '30mm', thickness: '2.87mm', condition: '미사용 (Brilliant Uncirculated)', verified: false }
+    specs: { year: '2027', mint: '캐나다 왕립 조폐국 (Royal Canadian Mint)', country: '캐나다', purity: '99.99% (.9999) 순금', weight: '1oz (31.1g)', diameter: '30mm', thickness: '2.87mm', condition: '미사용 (Brilliant Uncirculated)', verified: true }
   },
   {
     keywords: ['2026 브리타니아', '2026 britannia'],
