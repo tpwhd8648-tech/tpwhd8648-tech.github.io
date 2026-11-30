@@ -25,6 +25,7 @@
 // ===== 상품명 → 이미지 파일명 매핑 =====
 const IMAGE_MAP = [
   { keywords: ['2026 메이플리프', '2026 메이플 리프', '2026 메이플', '2026 maple'],         file: 'products/2026/maple.png' },
+  { keywords: ['2027 메이플리프', '2027 메이플 리프', '2027 메이플', '2027 maple'],         file: 'products/2027/maple.png' },
   { keywords: ['2026 브리타니아', '2026 britannia'],                   file: 'products/2026/britannia.png' },
   { keywords: ['2027 브리타니아', '2027 britannia'],                   file: 'products/2027/britannia.png' },
   { keywords: ['2026 캥거루', '2026 kangaroo'],                        file: 'products/2026/kangaroo.png' },
